@@ -9,7 +9,7 @@ This wiki will help you get started with our **React Native Web** app.
 Before writing any code, please read the following:
 
 - [Project Overview](Project-Overview)
-- [Github Workflow](Github-Worflow)
+- [Github-Workflow](Github-Worflow)
 - [Installation Guide](Installation-Guide)
 - [Code Style Guide](Code-Style-Guide)
 
