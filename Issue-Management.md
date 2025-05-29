@@ -6,7 +6,7 @@
 
 | Label              | Purpose                                 |
 | ------------------ | --------------------------------------- |
-| `bug`              | Something is broken                     |
+| `hotfix`           | Something is broken                     |
 | `feature`          | A new feature request                   |
 | `enhancement`      | Improvement to an existing feature      |
 | `documentation`    | Docs updates or corrections             |
