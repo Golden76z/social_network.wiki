@@ -1,12 +1,8 @@
 # 🧩 React Native Web Mini Guide
 
-A quick primer on building **cross-platform apps** using **React Native** and running them on the **Web**.
-
-Inspired by [Component Party](https://component.party), but for React Native Web.
-
 ---
 
-## 🏁 What Is React Native Web?
+## What Is React Native Web?
 
 React Native Web brings React Native components (`<View>`, `<Text>`, etc.) to the browser by mapping them to HTML + CSS equivalents.
 
@@ -33,6 +29,8 @@ npm run web
 You can manually wire React Native into a Next.js app using Babel, Webpack, and `react-native-web`.
 
 Docs: [https://necolas.github.io/react-native-web/docs/](https://necolas.github.io/react-native-web/docs/)
+
+Starter template: [https://github.com/vercel/next.js/tree/canary/examples/with-react-native-web](https://github.com/vercel/next.js/tree/canary/examples/with-react-native-web)
 
 ---
 
@@ -158,6 +156,125 @@ Use [`react-navigation`](https://reactnavigation.org) for mobile and [`next/rout
 
 ---
 
+## 🧰 Common UI Patterns
+
+### 📍 Button
+
+```tsx
+import { Pressable, Text, StyleSheet } from 'react-native';
+
+export default function MyButton({ onPress }) {
+  return (
+    <Pressable style={styles.button} onPress={onPress}>
+      <Text style={styles.text}>Click Me</Text>
+    </Pressable>
+  );
+}
+
+const styles = StyleSheet.create({
+  button: {
+    padding: 12,
+    backgroundColor: '#6366f1',
+    borderRadius: 6,
+  },
+  text: {
+    color: '#fff',
+    textAlign: 'center',
+    fontWeight: 'bold',
+  },
+});
+```
+
+---
+
+### 📍 Form with TextInput
+
+```tsx
+import { View, TextInput, Button, Alert, StyleSheet } from 'react-native';
+import { useState } from 'react';
+
+export default function Form() {
+  const [name, setName] = useState('');
+
+  return (
+    <View style={styles.form}>
+      <TextInput
+        style={styles.input}
+        placeholder="Enter your name"
+        value={name}
+        onChangeText={setName}
+      />
+      <Button title="Submit" onPress={() => Alert.alert(`Hello, ${name}`)} />
+    </View>
+  );
+}
+
+const styles = StyleSheet.create({
+  form: {
+    gap: 12,
+    padding: 16,
+  },
+  input: {
+    padding: 12,
+    borderColor: '#ccc',
+    borderWidth: 1,
+    borderRadius: 4,
+  },
+});
+```
+
+---
+
+### 📍 Modal
+
+```tsx
+import { Modal, View, Text, Button, StyleSheet } from 'react-native';
+import { useState } from 'react';
+
+export default function MyModalExample() {
+  const [visible, setVisible] = useState(false);
+
+  return (
+    <View style={styles.wrapper}>
+      <Button title="Open Modal" onPress={() => setVisible(true)} />
+      <Modal
+        visible={visible}
+        transparent
+        animationType="slide"
+        onRequestClose={() => setVisible(false)}
+      >
+        <View style={styles.modalContainer}>
+          <View style={styles.modalContent}>
+            <Text>This is a modal!</Text>
+            <Button title="Close" onPress={() => setVisible(false)} />
+          </View>
+        </View>
+      </Modal>
+    </View>
+  );
+}
+
+const styles = StyleSheet.create({
+  wrapper: {
+    padding: 20,
+  },
+  modalContainer: {
+    flex: 1,
+    justifyContent: 'center',
+    backgroundColor: '#00000088',
+  },
+  modalContent: {
+    margin: 20,
+    padding: 20,
+    backgroundColor: '#fff',
+    borderRadius: 8,
+    elevation: 5,
+  },
+});
+```
+
+---
+
 ## 🧪 Try It Online
 
 * [Snack by Expo](https://snack.expo.dev)
@@ -172,4 +289,4 @@ React Native Web lets you **share your mobile UI code on the web** with minimal 
 
 ---
 
-> Want more examples? Add a section below like "How to make a button", "How to use a form", etc.
+> Want even more examples? Add sections for lists, tabs, drawers, gestures, or responsive layouts!
