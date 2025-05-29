@@ -17,7 +17,7 @@ Before writing any code, please read the following:
 
 ## 📚 Reference
 
-- [React Native Web Mini Guide](ReactNative-Web-Basic)
+- [React Native Web](ReactNative-Web-Basic)
 - [Common UI Components](Common-UI-Components)
 - [Platform-Specific Code](Platform-Specific-Code)
 - [Navigation & Routing](Navigation-and-Routing)
