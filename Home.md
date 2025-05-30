@@ -38,8 +38,8 @@ Before contributing, make sure to read the following:
 
 - [Code Style Guide (TODO)](Code-Style-Guide)
 - [Git Workflow & Branch Naming](Github-Workflow)
-- [Writing Docs (TODO)](Writing-Documentation)
-- [Issue Labels & Tracking (TODO)](Issue-Management)
+- [Writing Docs](Writing-Documentation)
+- [Issue Labels & Tracking](Issue-Management)
 
 ---
 
