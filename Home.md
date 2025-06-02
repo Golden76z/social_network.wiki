@@ -17,11 +17,8 @@ Before contributing, make sure to read the following:
 
 ## 🚀 Frontend (React Native Web + Next.js)
 
-- [React Native Web Mini Guide](ReactNative-Web-Basics)
 - [Common UI Components (TODO)](Common-UI-Components)
 - [Styling Guide (NativeWind/Tailwind) (TODO)](Styling-Guide)
-- [Navigation & Routing (TODO)](Navigation-and-Routing)
-- [State Management (TODO)](State-Management)
 
 ---
 
@@ -34,35 +31,12 @@ Before contributing, make sure to read the following:
 
 ---
 
-## 🧑‍💻 Developer Guidelines
+## 🧑‍💻 Developer Guidelines & Tools
 
 - [Code Style Guide (TODO)](Code-Style-Guide)
 - [Git Workflow & Branch Naming](Github-Workflow)
 - [Writing Docs](Writing-Documentation)
 - [Issue Labels & Tracking](Issue-Management)
-
----
-
-## 🧪 Testing & CI/CD
-
-- [Running Tests (Frontend) (TODO)](Running-Tests-Frontend)
-- [Running Tests (Backend) (TODO)](Running-Tests-Backend)
-- [CI/CD Pipeline Overview (TODO)](CI-CD-Pipeline)
-
----
-
-## 📦 Deployment
-
-- [Frontend Deployment (Vercel/Fly.io) (TODO)](Frontend-Deployment)
-- [Backend Deployment (Fly.io/Render) (TODO)](Backend-Deployment)
-- [Environment Secrets & Configuration (TODO)](Secrets-and-Config)
-
----
-
-## 🆘 Help & Resources
-
-- [Troubleshooting (TODO)](Troubleshooting)
 - [Useful Dev Tools (TODO)](Useful-Dev-Tools)
-- [External References (TODO)](External-References)
 
 ---
