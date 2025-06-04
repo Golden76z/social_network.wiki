@@ -15,7 +15,7 @@ Before contributing, make sure to read the following:
 
 ---
 
-## 🚀 Frontend (React Native Web + Next.js)
+## 🚀 Frontend (React + Next.js + Electron)
 
 - [UI Components & Playground](UI-Components-Playground)
 - [Styling Guide (Tailwind) (TODO)](Styling-Guide)
