@@ -24,19 +24,14 @@ Before contributing, make sure to read the following:
 
 ## 🧰 Backend (Golang API)
 
-- [API Architecture Overview (TODO)](API-Architecture)
-- [Routing & Controllers (TODO)](Routing-and-Controllers)
-- [Database Setup (TODO)](Database-Setup)
-- [Authentication & Security (TODO)](Authentication-and-Security)
+- [Database Requests (TODO)](Database-Request)
 
 ---
 
 ## 🧑‍💻 Developer Guidelines & Tools
 
-- [Code Style Guide (TODO)](Code-Style-Guide)
 - [Git Workflow & Branch Naming](Github-Workflow)
 - [Writing Docs](Writing-Documentation)
 - [Issue Labels & Tracking](Issue-Management)
-- [Useful Dev Tools (TODO)](Useful-Dev-Tools)
 
 ---
