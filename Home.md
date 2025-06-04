@@ -17,8 +17,8 @@ Before contributing, make sure to read the following:
 
 ## 🚀 Frontend (React Native Web + Next.js)
 
-- [Common UI Components (TODO)](Common-UI-Components)
-- [Styling Guide (NativeWind/Tailwind) (TODO)](Styling-Guide)
+- [UI Components & Playground](UI-Components-Playground)
+- [Styling Guide (Tailwind) (TODO)](Styling-Guide)
 
 ---
 
