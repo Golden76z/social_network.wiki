@@ -20,6 +20,8 @@ Before contributing, make sure to read the following:
 - [UI Components & Playground](UI-Components-Playground)
 - [Styling Guide (Tailwind)](Styling-Guide)
 
+- [User Flow Diagrams](User-Flow-Diagrams)
+
 ---
 
 ## 🧰 Backend (Golang API)
