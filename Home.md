@@ -7,8 +7,6 @@
 
 ## 🛠 Getting Started
 
-Before contributing, make sure to read the following:
-
 - [Project Structure (TODO)](Project-Structure)
 - [Installation Guide (TODO)](Installation-Guide)
 - [Environment Variables (TODO)](Environment-Variables)
@@ -18,8 +16,7 @@ Before contributing, make sure to read the following:
 ## 🚀 Frontend (React + Next.js + Electron)
 
 - [UI Components & Playground](UI-Components-Playground)
-- [Styling Guide (Tailwind)](Styling-Guide)
-
+- [Styling Guide (Tailwind)](Styling-Guide)  
 - [User Flow Diagrams](User-Flow-Diagrams)
 
 ---
