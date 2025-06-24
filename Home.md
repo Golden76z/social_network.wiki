@@ -23,7 +23,7 @@
 
 ## 🧰 Backend (Golang API)
 
-- [Database Requests (TODO)](Database-Request)
+- [Database Requests](Database-Request)
 
 ---
 
