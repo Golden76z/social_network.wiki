@@ -24,6 +24,7 @@
 ## 🧰 Backend (Golang API)
 
 - [Database Requests](Database-Request)
+- [JSON Web Token](JSON-Web-Token)
 
 ---
 
