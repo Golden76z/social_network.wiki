@@ -1,5 +1,6 @@
-<html><head></head><body><h1>JWT (JSON Web Token) Documentation</h1>
-<h2>Table of Contents</h2>
+# JWT (JSON Web Token) Documentation</h1>
+[Documentation-link](https://auth0.com/docs/secure/tokens/json-web-tokens)
+## Table of Contents</h2>
 <ul>
 <li><a href="#what-is-jwt">What is JWT?</a></li>
 <li><a href="#jwt-structure">JWT Structure</a></li>
@@ -276,9 +277,8 @@ openssl rsa -in private.pem -pubout -out public.pem
 <li>Non-repudiation is important</li>
 <li>You need flexible key rotation</li>
 </ul>
-<h2>Conclusion</h2>
-<p>JWTs provide a powerful and flexible way to handle authentication and information exchange. The choice between HS256 and RS256 depends on your specific use case, security requirements, and system architecture. HS256 offers simplicity and performance, while RS256 provides better security and scalability for distributed systems.</p>
-<p>Always prioritize security in your implementation, validate all tokens properly, and follow industry best practices for key management and token handling.</p></body></html># JWT (JSON Web Token) Documentation
+
+# JWT (JSON Web Token) Documentation
 
 ## Table of Contents
 - [[What is JWT?](https://github.com/Golden76z/social_network/wiki/JSON-Web-Token#what-is-jwt)](#what-is-jwt)
@@ -568,9 +568,3 @@ openssl rsa -in private.pem -pubout -out public.pem
 - You're building APIs for third-party consumption
 - Non-repudiation is important
 - You need flexible key rotation
-
-## Conclusion
-
-JWTs provide a powerful and flexible way to handle authentication and information exchange. The choice between HS256 and RS256 depends on your specific use case, security requirements, and system architecture. HS256 offers simplicity and performance, while RS256 provides better security and scalability for distributed systems.
-
-Always prioritize security in your implementation, validate all tokens properly, and follow industry best practices for key management and token handling.
