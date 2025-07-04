@@ -2,7 +2,11 @@
 
 ## Wireframe
 
-- [penpot](https://design.penpot.app/#/workspace?team-id=f63455a0-4312-11ec-aa16-23056af0be2f&file-id=fd8d4288-9979-819c-8006-594e6062016d)
+- [Penpot](https://design.penpot.app/#/workspace?team-id=f63455a0-4312-11ec-aa16-23056af0be2f&file-id=fd8d4288-9979-819c-8006-594e6062016d)  
+
+## User Flow
+
+- [UserFlow Figma](https://www.figma.com/board/KDCCZ3iqOiX7ejOK8M6r3o/User-flow-template--Community-?node-id=0-1&p=f&t=m5YY9oeNVmEKO7ZM-0)
 
 ### Pages:
 
