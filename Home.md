@@ -1,5 +1,6 @@
 # Social Network Wiki
 
+- [Links - Penpot - Figma](Temp)
 - **React Native Web** + **Next.js** for the front end (cross-platform)
 - **Go (Golang)** for the API/backend server
 
@@ -35,7 +36,3 @@
 - [Issue Labels & Tracking](Issue-Management)
 
 ---
-
-## 🧑‍💻 Developer Guidelines & Tools
-
-- [Temp](Temp)
